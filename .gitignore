@@ -1,0 +1,8 @@
+# proofshot captures screenshots as artifacts — never commit them
+test-results/
+*.proof.png
+*.png
+
+# editor / OS noise
+.DS_Store
+*.swp
