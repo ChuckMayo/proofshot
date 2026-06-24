@@ -1,7 +1,6 @@
 ---
 name: proofshot
 description: "Host UI-proof screenshots on an orphan `ci-proofs` git branch and embed them in a PR or comment, using only gh + a PAT (no browser session, no PNGs committed to code branches). Use whenever an agent needs to attach before/after visual proof to a pull request or comment."
-trigger: /proofshot
 ---
 
 # /proofshot
