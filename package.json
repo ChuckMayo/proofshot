@@ -1,0 +1,35 @@
+{
+  "name": "proofshot",
+  "version": "0.1.0",
+  "description": "Attach before/after screenshot evidence to PRs without committing images to code history — hosts each PNG on an orphan ci-proofs branch and embeds a SHA-pinned raw URL. Zero runtime dependencies; no gh, no jq.",
+  "type": "module",
+  "bin": {
+    "proofshot": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "screenshot",
+    "pull-request",
+    "ci",
+    "evidence",
+    "github",
+    "proof"
+  ],
+  "license": "MIT",
+  "author": "Charlie Helman",
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

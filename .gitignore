@@ -3,6 +3,10 @@ test-results/
 *.proof.png
 *.png
 
+# build + deps
+node_modules/
+dist/
+
 # editor / OS noise
 .DS_Store
 *.swp
