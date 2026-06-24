@@ -30,7 +30,7 @@ export function parseRepo(url: string): string | null {
     if (slash < 0) return null;
     s = s.slice(slash + 1); // drop [user@]host[:port]
   }
-  s = s.replace(/\.git$/, "").replace(/\/+$/, "");
+  s = s.replace(/\/+$/, "").replace(/\.git$/, ""); // trailing slash first, then .git/
   const parts = s.split("/").filter(Boolean);
   if (parts.length < 2) return null;
   return `${parts[parts.length - 2]}/${parts[parts.length - 1]}`;
